@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reset your LastPass Master Password</title>
+  <!-- Tailwind via CDN for quick styling; replace with your build pipeline in production -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Guided, self‑serve portal that routes users to official LastPass recovery methods: Mobile Account Recovery, SMS Account Recovery, Recovery One‑Time Password, and Revert Password."/>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 py-6">
+      <h1 class="text-2xl md:text-3xl font-semibold">LastPass — Self‑Service Master Password Reset</h1>
+      <p class="text-sm md:text-base text-slate-600 mt-1">Follow the steps below to recover or reset your LastPass master password using official methods. Nothing on this page ever touches your credentials.</p>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 py-8 space-y-8">
+    <!-- Step 0: Quick checks -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <h2 class="text-xl font-semibold flex items-center gap-2"><span class="inline-block w-6 h-6 rounded-full bg-indigo-600 text-white text-center leading-6">0</span> Quick checks</h2>
+      <ul class="list-disc pl-6 mt-3 text-sm md:text-base space-y-2">
+        <li>Make sure you know the <strong>email</strong> on your LastPass account.</li>
+        <li>If you changed your master password in the last <strong>30 days</strong>, you may be able to <em>revert</em> to the previous one (see option D below).</li>
+        <li>For Mobile or SMS recovery, ensure you have your <strong>phone</strong> handy and are signed into the LastPass mobile app (if set up previously).</li>
+      </ul>
+    </section>
+
+    <!-- Step 1: Choose your recovery path -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <h2 class="text-xl font-semibold flex items-center gap-2"><span class="inline-block w-6 h-6 rounded-full bg-indigo-600 text-white text-center leading-6">1</span> Pick a recovery method</h2>
+      <p class="text-slate-600 text-sm md:text-base mt-2">Use the most convenient option you previously set up. If one fails, try the next.</p>
+
+      <div class="grid md:grid-cols-2 gap-4 mt-6">
+        <!-- A. Mobile Account Recovery -->
+        <div class="border rounded-xl p-5">
+          <h3 class="font-semibold text-lg">A) Mobile Account Recovery</h3>
+          <p class="text-sm text-slate-600 mt-1">Reset via the LastPass mobile app (biometrics/OS PIN). Best if you enabled Mobile Account Recovery before you were locked out.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button data-open="recover" data-open-tab="mobile" class="lp-btn">Start</button>
+            <a class="lp-link" href="https://lastpass.com/recover.php" target="_blank" rel="noopener">Open Recovery Portal</a>
+          </div>
+        </div>
+
+        <!-- B. SMS Account Recovery -->
+        <div class="border rounded-xl p-5">
+          <h3 class="font-semibold text-lg">B) SMS Account Recovery</h3>
+          <p class="text-sm text-slate-600 mt-1">Use a code sent by SMS to trigger recovery (requires a phone number set for SMS Account Recovery and a previously created Recovery One‑Time Password in your browser).</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button data-open="recover" data-open-tab="sms" class="lp-btn">Start</button>
+            <a class="lp-link" href="https://lastpass.com/recover.php" target="_blank" rel="noopener">Open Recovery Portal</a>
+          </div>
+        </div>
+
+        <!-- C. Recovery One-Time Password (browser) -->
+        <div class="border rounded-xl p-5">
+          <h3 class="font-semibold text-lg">C) Recovery One‑Time Password (Browser)</h3>
+          <p class="text-sm text-slate-600 mt-1">If you previously logged in on this browser/extension, a Recovery OTP may be available to complete recovery.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <button data-open="recover" data-open-tab="rotp" class="lp-btn">Start</button>
+            <a class="lp-link" href="https://lastpass.com/recover.php" target="_blank" rel="noopener">Open Recovery Portal</a>
+          </div>
+        </div>
+
+        <!-- D. Revert to Previous Master Password -->
+        <div class="border rounded-xl p-5">
+          <h3 class="font-semibold text-lg">D) Revert to Previous Master Password (≤30 days)</h3>
+          <p class="text-sm text-slate-600 mt-1">If you changed your master password recently, you can revert to the prior one. This may roll back your vault to that date.</p>
+          <div class="mt-3 flex flex-wrap gap-2">
+            <a class="lp-btn inline-flex items-center justify-center" href="https://lastpass.com/revert.php" target="_blank" rel="noopener">Open Revert Tool</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Step 2: Business / Admin path -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <h2 class="text-xl font-semibold flex items-center gap-2"><span class="inline-block w-6 h-6 rounded-full bg-indigo-600 text-white text-center leading-6">2</span> For Business users</h2>
+      <p class="text-sm md:text-base text-slate-700 mt-2">If your company uses LastPass Business and your admin enabled the policy allowing Super Admin reset, contact your IT team. They can initiate a reset for you.</p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <a class="lp-link" href="https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Freset-user-master-password-super-admin.html" target="_blank" rel="noopener">Admin: How Super Admin Reset Works</a>
+      </div>
+    </section>
+
+    <!-- Troubleshooting accordion -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <h2 class="text-xl font-semibold flex items-center gap-2"><span class="inline-block w-6 h-6 rounded-full bg-indigo-600 text-white text-center leading-6">3</span> Troubleshooting (loops, errors, no code)</h2>
+
+      <div class="mt-4 space-y-3" id="faq">
+        <details class="border rounded-lg p-4">
+          <summary class="font-medium">Recovery seems to loop or says the link is invalid/expired</summary>
+          <ul class="list-disc pl-6 mt-2 text-sm space-y-2">
+            <li>Try the recovery on the same <strong>browser + extension</strong> where you previously logged in (that device likely holds the Recovery OTP).</li>
+            <li>Don’t clear browser cache/temp files until after recovery; that can remove the Recovery OTP.</li>
+            <li>If possible, try a different profile or another device where you had logged in before.</li>
+            <li>If you never logged in on this browser before, use <em>Mobile</em> or <em>SMS</em> recovery (if set up).</li>
+          </ul>
+        </details>
+
+        <details class="border rounded-lg p-4">
+          <summary class="font-medium">I’m not receiving the verification email/SMS</summary>
+          <ul class="list-disc pl-6 mt-2 text-sm space-y-2">
+            <li>Check spam/junk folders and any email filtering rules.</li>
+            <li>Confirm the account email and mobile number on file are correct (ask IT if Business‑managed).</li>
+            <li>Some countries can’t receive LastPass SMS. If SMS fails, try Mobile Account Recovery or Recovery OTP.</li>
+          </ul>
+        </details>
+
+        <details class="border rounded-lg p-4">
+          <summary class="font-medium">Mobile Account Recovery hangs</summary>
+          <ul class="list-disc pl-6 mt-2 text-sm space-y-2">
+            <li>Force‑quit and reopen the LastPass mobile app, ensure you’re online, and retry.</li>
+            <li>Ensure biometric/PIN unlock is enabled for the app and the device has a screen lock.</li>
+          </ul>
+        </details>
+
+        <details class="border rounded-lg p-4">
+          <summary class="font-medium">I changed my password recently but still can’t log in</summary>
+          <p class="mt-2 text-sm">If it’s been ≤30 days since the change, try the <a class="text-indigo-600 underline" href="https://lastpass.com/revert.php" target="_blank" rel="noopener">Revert tool</a>. Note you may lose items added since the change.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Knowledge base quick links -->
+    <section class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
+      <h2 class="text-xl font-semibold">Official guides & setup links</h2>
+      <div class="grid sm:grid-cols-2 gap-3 mt-3 text-sm" id="kb"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-xs text-slate-500 pb-10">
+      <p>© <span id="yr"></span> • This helper page simply routes to official LastPass recovery. It never collects or processes credentials.</p>
+    </footer>
+  </main>
+
+  <template id="kb-item">
+    <a class="block border rounded-xl p-4 hover:border-indigo-300 focus:ring-2 focus:ring-indigo-200 outline-none" target="_blank" rel="noopener"></a>
+  </template>
+
+  <dialog id="recoverDialog" class="rounded-2xl p-0 w-full max-w-xl shadow-xl">
+    <form method="dialog" class="bg-white rounded-2xl overflow-hidden">
+      <div class="px-6 py-4 border-b">
+        <h3 class="text-lg font-semibold">Start Recovery</h3>
+      </div>
+      <div class="p-6 space-y-4 text-sm">
+        <div id="tab-mobile" class="hidden">
+          <p>1) Open the LastPass app on your phone or tablet and follow the <em>Account Recovery</em> prompts.</p>
+          <p>2) If prompted, approve with Face/Touch ID or device PIN.</p>
+          <div class="flex gap-2 mt-3">
+            <a class="lp-btn" href="https://lastpass.com/recover.php" target="_blank" rel="noopener">Open Recovery Portal</a>
+            <a class="lp-link" href="https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Faccount-recovery-android.html" target="_blank" rel="noopener">Android steps</a>
+            <a class="lp-link" href="https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Faccount-recovery-ios.html" target="_blank" rel="noopener">iOS steps</a>
+          </div>
+        </div>
+        <div id="tab-sms" class="hidden">
+          <p>1) Use the portal to send an SMS code to your verified number.</p>
+          <p>2) After verification, complete the recovery. A Recovery One‑Time Password must exist on the device/browser where you finish.</p>
+          <div class="flex gap-2 mt-3">
+            <a class="lp-btn" href="https://lastpass.com/recover.php" target="_blank" rel="noopener">Open Recovery Portal</a>
+            <a class="lp-link" href="https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2FSet_Up_SMS_Account_Recovery.html" target="_blank" rel="noopener">About SMS Recovery</a>
+          </div>
+        </div>
+        <div id="tab-rotp" class="hidden">
+          <p>1) Run recovery on the same browser + LastPass extension where you previously logged in.</p>
+          <p>2) Don’t clear cache/temp files until recovery is complete.</p>
+          <div class="flex gap-2 mt-3">
+            <a class="lp-btn" href="https://lastpass.com/recover.php" target="_blank" rel="noopener">Open Recovery Portal</a>
+            <a class="lp-link" href="https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2FUse_One_Time_Passwords.html" target="_blank" rel="noopener">About Recovery OTP</a>
+          </div>
+        </div>
+      </div>
+      <div class="px-6 py-4 border-t flex justify-end gap-2">
+        <button class="lp-btn-secondary">Close</button>
+      </div>
+    </form>
+  </dialog>
+
+  <style>
+    .lp-btn { @apply px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-300; }
+    .lp-btn-secondary { @apply px-4 py-2 rounded-lg bg-slate-100 text-slate-800 text-sm hover:bg-slate-200 focus:outline-none focus:ring-2 focus:ring-slate-300; }
+    .lp-link { @apply inline-flex items-center text-indigo-600 text-sm underline; }
+  </style>
+
+  <script>
+    // Year footer
+    document.getElementById('yr').textContent = new Date().getFullYear();
+
+    // KB links to render
+    const kb = [
+      ["Open the Recovery Portal", "https://lastpass.com/recover.php"],
+      ["Set up all account recovery options", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Fset-up-account-recovery.html"],
+      ["Mobile recovery (Android)", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Faccount-recovery-android.html"],
+      ["Mobile recovery (iOS)", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Faccount-recovery-ios.html"],
+      ["Set up SMS Account Recovery", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2FSet_Up_SMS_Account_Recovery.html"],
+      ["Recovery One‑Time Password (browser)", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2FUse_One_Time_Passwords.html"],
+      ["Revert to previous master password (≤30 days)", "https://lastpass.com/revert.php"],
+      ["Super Admin reset (Business)", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Freset-user-master-password-super-admin.html"],
+      ["Having trouble logging in? (FAQ)", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Fhaving-trouble-logging-in-faq.html"],
+      ["Troubleshoot recovery failures", "https://support.lastpass.com/s/document-item?_LANG=enus&bundleId=lastpass&language=en_US&topicId=LastPass%2Ftroubleshoot_lastpass_users_account_recovery_failed.html"],
+    ];
+
+    const kbGrid = document.getElementById('kb');
+    const tpl = document.getElementById('kb-item');
+    kb.forEach(([label, href]) => {
+      const a = tpl.content.firstElementChild.cloneNode(true);
+      a.textContent = label;
+      a.href = href;
+      kbGrid.appendChild(a);
+    });
+
+    // Modal logic
+    const dlg = document.getElementById('recoverDialog');
+    const tabs = {
+      mobile: document.getElementById('tab-mobile'),
+      sms: document.getElementById('tab-sms'),
+      rotp: document.getElementById('tab-rotp'),
+    };
+
+    function openDialog(which) {
+      Object.values(tabs).forEach(el => el.classList.add('hidden'));
+      (tabs[which] || tabs['mobile']).classList.remove('hidden');
+      if (typeof dlg.showModal === 'function') dlg.showModal();
+      else dlg.setAttribute('open', '');
+    }
+
+    document.body.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-open="recover"]');
+      if (btn) {
+        e.preventDefault();
+        openDialog(btn.getAttribute('data-open-tab'));
+      }
+    });
+
+    // Simple user agent hint (optional)
+    (function uaHint(){
+      const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+      if (isMobile) {
+        // Nudge mobile users toward Mobile Account Recovery
+        openDialog('mobile');
+      }
+    })();
+  </script>
+</body>
+</html>
